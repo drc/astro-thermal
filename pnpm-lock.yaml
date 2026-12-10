@@ -59,8 +59,8 @@ importers:
         specifier: ^26.6.6
         version: 26.6.6
       cloudflared:
-        specifier: ^0.7.3
-        version: 0.7.3
+        specifier: ^0.9.0
+        version: 0.9.0
       oxfmt:
         specifier: ^0.79.0
         version: 0.79.0(@astrojs/compiler-rs@0.5.3)
@@ -1149,8 +1149,8 @@ packages:
     resolution: {integrity: sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==}
     engines: {node: '>=8'}
 
-  cloudflared@0.7.3:
-    resolution: {integrity: sha512-dR4QMS4PbD287QqOV/vAoE1BcQCXphLOVrN9vjNUgkLrPDA5qxn9Dz0VId0P7/Czj4Mxu3hoLgbrVx5OtOWr5Q==}
+  cloudflared@0.9.0:
+    resolution: {integrity: sha512-QcTrK6yur5ZOUbMgCC3ir1hnzoDVHRLnUmOc5ZuOC9ZFAvPeppzT8+gGSdatTWPOT/7koT/kKF0L4q+j8coenQ==}
     hasBin: true
 
   clsx@2.1.1:
@@ -2935,7 +2935,7 @@ snapshots:
 
   ci-info@4.5.0: {}
 
-  cloudflared@0.7.3: {}
+  cloudflared@0.9.0: {}
 
   clsx@2.1.1: {}
 
